@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pink Progress — Саморозвиток</title>
+    <!-- Підключаємо нашу красу -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ГОЛОВНА СТОРІНКА -->
+    <div id="main-page" class="page">
+        <div class="card">
+            <div class="emoji">🌸</div>
+            <h1>Привіт! 👋</h1>
+            <p>Раз ти перейшов на цей сайт, це означає, що тебе цікавить саморозвиток та те, як правильно планувати свій час. Ти на правильному шляху до кращої версії себе!</p>
+            <p class="sub-text">Якщо ти готовий почати змінювати своє життя прямо зараз — тисни на кнопку нижче!</p>
+            <button class="barbie-btn" onclick="goToNextPage()">Я готовий!</button>
+        </div>
+    </div>
+
+    <!-- СТОРІНКА З ПОРАДАМИ -->
+    <div id="tips-page" class="page hidden">
+        <div class="card">
+            <div class="emoji">✨</div>
+            <h1>Твій старт у саморозвитку!</h1>
+            <p>Ось 3 прості поради, з чого почати планування часу вже сьогодні:</p>
+            <ul class="tips-list">
+                <li><strong>1. Обмеж свій екранний час на мінімум:</strong> Чим менше часу ти проводиш за гаджетами, тим краще стає твоє життя. Ти починаєш розуміти, що тебе оточують такі прекрасні речі, які раніше ти навіть не помічав!</li>
+                <li><strong>2. Плануй свій час:</strong> Спробуй розпланувати свій день, тиждень, місяць і навіть рік. Можливо спочатку ти не побачиш різниці, але з часом ти зрозумієш як сильно змінилось твоє життя.</li>
+                <li><strong>3. Корисні відпочинки:</strong> Всі звикли асоціювати відпочинок з годинним сидінням в телефоні, але це зовсім не правильно. В нас має бути корисний і головне якісний відпочинок. Це може бути читання цікавої книги, настільні ігри чи проста прогулянка, але після такого відпочинку ти будеш відчувати себе повним енергії, а від телефону — навпаки!</li>
+            </ul>
+            <button class="back-btn" onclick="goToMainPage()">Назад на головну</button>
+        </div>
+    </div>
+
+    <!-- Магія кнопки -->
+    <script>
+        function goToNextPage() {
+            document.getElementById('main-page').classList.add('hidden');
+            document.getElementById('tips-page').classList.remove('hidden');
+        }
+        function goToMainPage() {
+            document.getElementById('tips-page').classList.add('hidden');
+            document.getElementById('main-page').classList.remove('hidden');
+        }
+    </script>
+
+</body>
+</html>
